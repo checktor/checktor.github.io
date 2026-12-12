@@ -27,6 +27,13 @@ export class OverviewComponent {
       imgAlt: 'Raspberry Pi'
     },
     {
+      link: 'linux-cheat-sheet',
+      title: 'Linux Cheat Sheet',
+      content: 'Helpful little Linux tools.',
+      imgSrc: '/imgs/raspberry-pi.jpg',
+      imgAlt: 'Raspberry Pi'
+    },
+    {
       link: 'under-construction',
       title: 'Under construction',
       content: 'Stay tuned!',
