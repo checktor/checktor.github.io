@@ -39,11 +39,23 @@ Resulting build artifacts can be found in `./dist/app` folder.
 ## Dependencies
 
 * @angular/material - Material Design components.
-  * @angular/cdk
+    * @angular/cdk
 * @ng-bootstrap/ng-bootstrap - Bootstrap CSS framework.
-  * bootstrap
-  * @popperjs/core
+    * bootstrap
+    * @popperjs/core
 * ngx-markdown - Markdown rendering.
-  * marked
-  * prismjs
+    * marked
+    * prismjs
 * @playwright/test - Integration tests.
+
+## Workarounds
+
+Added the following to `build.options` section of `angular.json` due to ngx-markdown issue. See https://github.com/jfcere/ngx-markdown/issues/681 for details.
+
+```json
+{
+  "externalDependencies": [
+    "marked-katex-extension"
+  ]
+}
+```

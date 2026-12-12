@@ -31,9 +31,9 @@
     "@angular/cli": "^22",
     "@angular/compiler-cli": "^22",
     "@playwright/test": "~1.61",
-    "@types/node": "^24",
-    "jsdom": "^28",
+    "@types/node": "^26",
+    "jsdom": "^31",
     "typescript": "~6.0",
-    "vitest": "^4"
+    "vitest": "^5"
   }
 }
